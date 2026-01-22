@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Komputery</title>
+    <link rel="stylesheet" href="styl.css" />
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon" />
+  </head>
+  <body>
+    <div class="cont">
+      <div class="header">
+        <img src="animacja.gif" alt="Pogotownie komputerowe" />
+      </div>
+      <div class="menu">
+        <a href="index.html">Strona Główna </a>
+        <a href="kontakt.html">Kontakt</a>
+      </div>
+      <div class="main">
+        <div class="blok"></div>
+        <div class="blok">
+          <h2>Kontakt</h2>
+          <table>
+            <tr>
+              <td>Imię:</td>
+              <td><input type="text" id="imie"/></td>
+            </tr>
+            <tr>
+              <td>Nazwisko:</td>
+              <td><input type="text" id="nazwisko"/></td>
+            </tr>
+            <tr>
+              <td>E-mail:</td>
+              <td><input type="email" id="email"></td>
+            </tr>
+            <tr>
+              <td>Zgłoszenie:</td>
+              <td><Select id="zgloszenie">
+                <option value="naprawa komputerów">naprawa komputerów</option>
+                <option value="odzyskiwanie danych">odzyskiwanie danych</option>
+                <option value="wirusy">wirusy</option>
+                <option value="konfiguracja LAN">konfiguracja LAN</option>
+              </Select></td>
+            </tr>
+            <tr>
+              <td></td>
+              <td><input type="checkbox" id="">Wyślij kopię wiadomości</input></td>
+            </tr>
+            <tr>
+              <td></td>
+              <td><button onclick="czysc()">Czyść</button><button onclick="wyslij()">Wyślij</button></td>
+            </tr>
+          </table>
+          <hr>
+          <p id="wynik"></p>
+        </div>
+        <div class="blok"></div>
+      </div>
+      <div class="footer">Autor: <i>00000000000</i></div>
+    </div>
+    
+    <script src="skrypt.js"></script>
+  </body>
+</html>
