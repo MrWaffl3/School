@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -7,14 +7,18 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <button onclick="b1()">Pytanie 1</button>
-    <button onclick="">Pytanie 2</button>
+    <h1>Wprowadź dane</h1>
+    <button id="tmp" onclick="b1()">Nazwa</button> <br />
+    <button id="tmp" onclick="b2()">Hasło</button> <br />
+    <button id="tmp" onclick="b3()">Data</button> <br />
+    <button id="tmp" onclick="b4()">Plik CV</button> <br />
 
     <div id="box" style="display: none">
       <div class="container">
         <p id="par"></p>
         <div id="inputHolder"></div>
         <button id="btn">test</button>
+        <button id="cancel">Anuluj</button>
       </div>
     </div>
 
