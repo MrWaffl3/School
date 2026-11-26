@@ -5,6 +5,8 @@ using namespace std;
 
 string caesarCypher(string text, int key)
 {
+    key = key % 26;
+    cout << key << endl;
     string cyphered = text;
 
     if (key == 0)
@@ -15,20 +17,21 @@ string caesarCypher(string text, int key)
         if (cyphered[i] < 97 || cyphered[i] > 122)
             continue;
 
-        cyphered[i] += key;
-
         // graniceeeeee
         int offset;
 
-        if (cyphered[i] > 122)
+        if (cyphered[i] + key > 122)
         {
             offset = cyphered[i] - 122;
-            cyphered[i] = 96 + offset;
+            cyphered[i] = 96 + offset + key;
         }
-        else if (cyphered[i] < 97)
+        else if (cyphered[i] + key < 97)
         {
             offset = 97 - cyphered[i];
-            cyphered[i] = 123 - offset;
+            cyphered[i] = 123 - offset + key;
+        }
+        else{
+            cyphered[i] += key;
         }
     }
 
